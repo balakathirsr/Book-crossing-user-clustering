@@ -1,0 +1,272 @@
+IFT 511 - Project Step 2 - Task 2
+Top 10 Popular Books per Cluster
+================================================================================
+
+Algorithm: K-Means
+Number of Clusters: 10
+================================================================================
+
+Cluster 0
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 1155
+2. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 550
+3. The Da Vinci Code | ISBN: 0385504209 | Frequency: 391
+4. The Red Tent (Bestselling Backlist) | ISBN: 0312195516 | Frequency: 293
+5. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 282
+6. Angels & Demons | ISBN: 0671027360 | Frequency: 267
+7. A Painted House | ISBN: 044023722X | Frequency: 265
+8. Unknown Title - ISBN: 0679781587 | ISBN: 0679781587 | Frequency: 257
+9. The Secret Life of Bees | ISBN: 0142001740 | Frequency: 251
+10. Snow Falling on Cedars | ISBN: 067976402X | Frequency: 229
+
+Cluster 1
+--------------------------------------------------------------------------------
+1. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 197
+2. Wild Animus | ISBN: 0971880107 | Frequency: 139
+3. The Red Tent (Bestselling Backlist) | ISBN: 0312195516 | Frequency: 106
+4. The Da Vinci Code | ISBN: 0385504209 | Frequency: 102
+5. Unknown Title - ISBN: 0679781587 | ISBN: 0679781587 | Frequency: 91
+6. A Painted House | ISBN: 044023722X | Frequency: 80
+7. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 78
+8. The Secret Life of Bees | ISBN: 0142001740 | Frequency: 76
+9. Girl with a Pearl Earring | ISBN: 0452282152 | Frequency: 71
+10. Where the Heart Is (Oprah's Book Club (Paperback)) | ISBN: 0446672211 | Frequency: 70
+
+Cluster 2
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 156
+2. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 109
+3. The Da Vinci Code | ISBN: 0385504209 | Frequency: 96
+4. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 88
+5. A Time to Kill | ISBN: 0440211727 | Frequency: 83
+6. The Pelican Brief | ISBN: 0440214041 | Frequency: 81
+7. The Horse Whisperer | ISBN: 0440222656 | Frequency: 79
+8. Snow Falling on Cedars | ISBN: 067976402X | Frequency: 77
+9. Harry Potter and the Sorcerer's Stone (Harry Potter (Paperback)) | ISBN: 059035342X | Frequency: 76
+10. Unknown Title - ISBN: 0679781587 | ISBN: 0679781587 | Frequency: 76
+
+Cluster 3
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 542
+2. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 79
+3. A Painted House | ISBN: 044023722X | Frequency: 63
+4. House of Sand and Fog | ISBN: 0375727345 | Frequency: 52
+5. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 47
+6. The Pelican Brief | ISBN: 0440214041 | Frequency: 46
+7. The Da Vinci Code | ISBN: 0385504209 | Frequency: 42
+8. The Pilot's Wife : A Novel | ISBN: 0316601950 | Frequency: 40
+9. The Poisonwood Bible: A Novel | ISBN: 0060930535 | Frequency: 39
+10. The Red Tent (Bestselling Backlist) | ISBN: 0312195516 | Frequency: 38
+
+Cluster 4
+--------------------------------------------------------------------------------
+1. The Body Farm | ISBN: 0425147622 | Frequency: 5
+2. A Time to Kill | ISBN: 0440211727 | Frequency: 5
+3. Go Eat Worms! (Goosebumps, No 21) | ISBN: 0590477439 | Frequency: 5
+4. The Adventures of Captain Underpants: An Epic Novel (Captain Underpants) | ISBN: 0590846280 | Frequency: 5
+5. I Know This Much Is True | ISBN: 0060987561 | Frequency: 4
+6. Stone Fox | ISBN: 0064401324 | Frequency: 4
+7. Rudolph the Red-Nosed Reindeer | ISBN: 0307100456 | Frequency: 4
+8. My First Book about Space (Golden Look-Look Books (Paperback)) | ISBN: 0307118703 | Frequency: 4
+9. The Grand and Wonderful Day (Little Golden Book) | ISBN: 0307302636 | Frequency: 4
+10. The Vampire Lestat (Vampire Chronicles, Book II) | ISBN: 0345313860 | Frequency: 4
+
+Cluster 5
+--------------------------------------------------------------------------------
+1. B Is for Burglar (Kinsey Millhone Mysteries (Paperback)) | ISBN: 0553280341 | Frequency: 22
+2. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 21
+3. The Pilot's Wife : A Novel | ISBN: 0316601950 | Frequency: 20
+4. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 20
+5. Wild Animus | ISBN: 0971880107 | Frequency: 20
+6. The Pelican Brief | ISBN: 0440214041 | Frequency: 19
+7. The Horse Whisperer | ISBN: 0440222656 | Frequency: 19
+8. Snow Falling on Cedars | ISBN: 067976402X | Frequency: 19
+9. The Perfect Storm : A True Story of Men Against the Sea | ISBN: 006101351X | Frequency: 18
+10. Midwives: A Novel | ISBN: 0375706771 | Frequency: 18
+
+Cluster 6
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 431
+2. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 294
+3. The Da Vinci Code | ISBN: 0385504209 | Frequency: 207
+4. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 170
+5. The Red Tent (Bestselling Backlist) | ISBN: 0312195516 | Frequency: 162
+6. The Secret Life of Bees | ISBN: 0142001740 | Frequency: 155
+7. Snow Falling on Cedars | ISBN: 067976402X | Frequency: 147
+8. The Firm | ISBN: 044021145X | Frequency: 145
+9. Where the Heart Is (Oprah's Book Club (Paperback)) | ISBN: 0446672211 | Frequency: 140
+10. The Joy Luck Club | ISBN: 0804106304 | Frequency: 140
+
+Cluster 7
+--------------------------------------------------------------------------------
+1. Unknown Title - ISBN:  9022906116 | ISBN:  9022906116 | Frequency: 1
+2. Unknown Title - ISBN: 0 7336 1053 6 | ISBN: 0 7336 1053 6 | Frequency: 1
+3. Unknown Title - ISBN: 0000000000 | ISBN: 0000000000 | Frequency: 1
+4. Unknown Title - ISBN: 00000000000 | ISBN: 00000000000 | Frequency: 1
+5. Unknown Title - ISBN: 0001055666 | ISBN: 0001055666 | Frequency: 1
+6. Autumn Story Brambly Hedge | ISBN: 0001837397 | Frequency: 1
+7. Red Shift | ISBN: 0001841572 | Frequency: 1
+8. THE COAL HOUSE T/PB | ISBN: 0001848445 | Frequency: 1
+9. Glue (First Facts - First Skills) | ISBN: 0001900277 | Frequency: 1
+10. Little Grey Rabbit's Christmas (Collins Colour Cubs) | ISBN: 0001941941 | Frequency: 1
+
+Cluster 8
+--------------------------------------------------------------------------------
+1. Her Highness, My Wife | ISBN: 0060001445 | Frequency: 1
+2. Love With the Proper Husband (Avon Historical Romance) | ISBN: 0060001453 | Frequency: 1
+3. Cherokee Warriors: The Lover (Cherokee Warriors) | ISBN: 0060001461 | Frequency: 1
+4. Cherokee Warriors: The Loner | ISBN: 006000147X | Frequency: 1
+5. When Night Falls | ISBN: 0060001801 | Frequency: 1
+6. With Her Last Breath | ISBN: 006000181X | Frequency: 1
+7. On a Wicked Dawn (Cynster Novels) | ISBN: 0060002050 | Frequency: 1
+8. The Lady Chosen | ISBN: 0060002069 | Frequency: 1
+9. A Gentleman's Honor | ISBN: 0060002077 | Frequency: 1
+10. The Lily and the Sword (Avon Romance) | ISBN: 0060002697 | Frequency: 1
+
+Cluster 9
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 55
+2. A Time to Kill | ISBN: 0440211727 | Frequency: 52
+3. The Firm | ISBN: 044021145X | Frequency: 47
+4. The Pelican Brief | ISBN: 0440214041 | Frequency: 46
+5. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 42
+6. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 42
+7. Red Dragon | ISBN: 0440206154 | Frequency: 40
+8. Harry Potter and the Sorcerer's Stone (Harry Potter (Paperback)) | ISBN: 059035342X | Frequency: 40
+9. Interview with the Vampire | ISBN: 0345337662 | Frequency: 39
+10. The Horse Whisperer | ISBN: 0440222656 | Frequency: 39
+
+Algorithm: Hierarchical Clustering
+Number of Clusters: 10
+================================================================================
+
+Cluster 0
+--------------------------------------------------------------------------------
+1. Wild Animus | ISBN: 0971880107 | Frequency: 2496
+2. The Lovely Bones: A Novel | ISBN: 0316666343 | Frequency: 1289
+3. The Da Vinci Code | ISBN: 0385504209 | Frequency: 878
+4. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 726
+5. The Red Tent (Bestselling Backlist) | ISBN: 0312195516 | Frequency: 718
+6. A Painted House | ISBN: 044023722X | Frequency: 639
+7. Unknown Title - ISBN: 0679781587 | ISBN: 0679781587 | Frequency: 636
+8. The Secret Life of Bees | ISBN: 0142001740 | Frequency: 611
+9. Snow Falling on Cedars | ISBN: 067976402X | Frequency: 610
+10. Angels & Demons | ISBN: 0671027360 | Frequency: 583
+
+Cluster 1
+--------------------------------------------------------------------------------
+1. Unknown Title - ISBN:  9022906116 | ISBN:  9022906116 | Frequency: 1
+2. Unknown Title - ISBN: 0 7336 1053 6 | ISBN: 0 7336 1053 6 | Frequency: 1
+3. Unknown Title - ISBN: 0000000000 | ISBN: 0000000000 | Frequency: 1
+4. Unknown Title - ISBN: 00000000000 | ISBN: 00000000000 | Frequency: 1
+5. Unknown Title - ISBN: 0001055666 | ISBN: 0001055666 | Frequency: 1
+6. Autumn Story Brambly Hedge | ISBN: 0001837397 | Frequency: 1
+7. Red Shift | ISBN: 0001841572 | Frequency: 1
+8. THE COAL HOUSE T/PB | ISBN: 0001848445 | Frequency: 1
+9. Glue (First Facts - First Skills) | ISBN: 0001900277 | Frequency: 1
+10. Little Grey Rabbit's Christmas (Collins Colour Cubs) | ISBN: 0001941941 | Frequency: 1
+
+Cluster 2
+--------------------------------------------------------------------------------
+1. For My Daughters | ISBN: 0060176180 | Frequency: 2
+2. Courting Trouble | ISBN: 0060185147 | Frequency: 2
+3. Divine Secrets of the Ya-Ya Sisterhood: A Novel | ISBN: 0060928336 | Frequency: 2
+4. One for the Money (Stephanie Plum Novels (Paperback)) | ISBN: 0061009059 | Frequency: 2
+5. The Salaryman's Wife (Children of Violence Series) | ISBN: 0061044431 | Frequency: 2
+6. Zen Attitude | ISBN: 006104444X | Frequency: 2
+7. The Liar's Club: A Memoir | ISBN: 0140179836 | Frequency: 2
+8. Baby Farm Animals (Little Golden Book Classic) | ISBN: 0307021750 | Frequency: 2
+9. Snow Puppies (Walt Disney's 101 Dalmatians) | ISBN: 0307987868 | Frequency: 2
+10. Full House (Janet Evanovich's Full Series) | ISBN: 0312983271 | Frequency: 2
+
+Cluster 3
+--------------------------------------------------------------------------------
+1. Liar | ISBN: 0001046438 | Frequency: 1
+2. T.S. Eliot Reading \"The Wasteland\" and Other Poems | ISBN: 000104687X | Frequency: 1
+3. The Fighting Man | ISBN: 0001047213 | Frequency: 1
+4. Brave New World | ISBN: 0001047973 | Frequency: 1
+5. Made in America | ISBN: 0001048082 | Frequency: 1
+6. Nothing Can Be Better | ISBN: 0001048473 | Frequency: 1
+7. Cary Grant, haunted idol | ISBN: 0002163713 | Frequency: 1
+8. Unknown Title - ISBN: 0002187957 | ISBN: 0002187957 | Frequency: 1
+9. Cocaine nights | ISBN: 0002241358 | Frequency: 1
+10. Of wee sweetie mice and men | ISBN: 0002252376 | Frequency: 1
+
+Cluster 4
+--------------------------------------------------------------------------------
+1. Jane's Aircraft Recognition Guide (Jane's Aircraft Recognition Guide) | ISBN: 0004722124 | Frequency: 1
+2. Ordinary Love | ISBN: 0006543936 | Frequency: 1
+3. Occam's razor | ISBN: 0006547230 | Frequency: 1
+4. Unknown Title - ISBN: 0007101937 | ISBN: 0007101937 | Frequency: 1
+5. Arabian Nights Murder | ISBN: 0020186002 | Frequency: 1
+6. AGE OF INNOCENCE (MOVIE TIE-IN) | ISBN: 002026478X | Frequency: 1
+7. Z for Zachariah | ISBN: 0020446500 | Frequency: 1
+8. Salazar Blinks (Collier Fiction) | ISBN: 002045211X | Frequency: 1
+9. For Whome the Bell Tolls  (REISSUE) (A Scribner Classic) | ISBN: 0020518501 | Frequency: 1
+10. The Old Man and the Sea (A Scribner Classic) | ISBN: 0020519109 | Frequency: 1
+
+Cluster 5
+--------------------------------------------------------------------------------
+1. Her Highness, My Wife | ISBN: 0060001445 | Frequency: 1
+2. Love With the Proper Husband (Avon Historical Romance) | ISBN: 0060001453 | Frequency: 1
+3. Cherokee Warriors: The Lover (Cherokee Warriors) | ISBN: 0060001461 | Frequency: 1
+4. Cherokee Warriors: The Loner | ISBN: 006000147X | Frequency: 1
+5. When Night Falls | ISBN: 0060001801 | Frequency: 1
+6. With Her Last Breath | ISBN: 006000181X | Frequency: 1
+7. On a Wicked Dawn (Cynster Novels) | ISBN: 0060002050 | Frequency: 1
+8. The Lady Chosen | ISBN: 0060002069 | Frequency: 1
+9. A Gentleman's Honor | ISBN: 0060002077 | Frequency: 1
+10. The Lily and the Sword (Avon Romance) | ISBN: 0060002697 | Frequency: 1
+
+Cluster 6
+--------------------------------------------------------------------------------
+1. The Thief of Always: A Fable | ISBN: 0002241447 | Frequency: 1
+2. Unknown Title - ISBN: 000647036X | ISBN: 000647036X | Frequency: 1
+3. M. C. Higgins, the Great | ISBN: 0020434901 | Frequency: 1
+4. Airborne: A Sentimental Journey | ISBN: 0020973403 | Frequency: 1
+5. Politically Correct Holiday Stories: For an Enlightened Yuletide Season | ISBN: 0028604202 | Frequency: 1
+6. Round the world with Ridgway | ISBN: 0030437512 | Frequency: 1
+7. Her Highness, My Wife | ISBN: 0060001445 | Frequency: 1
+8. The Lady Chosen | ISBN: 0060002069 | Frequency: 1
+9. The Lily and the Sword (Avon Romance) | ISBN: 0060002697 | Frequency: 1
+10. Engaged to Die : A Death on Demand Mystery (Death on Demand Mystery's) | ISBN: 0060004703 | Frequency: 1
+
+Cluster 7
+--------------------------------------------------------------------------------
+1. Sir Gawain and the Green Knight | ISBN: 0001053736 | Frequency: 1
+2. Pearl and Sir Orfeo | ISBN: 0001053744 | Frequency: 1
+3. The Illustrated Brontes of Haworth: Scenes and Characters from the Lives and Writings of the Bronte Sisters (Willow Books) | ISBN: 0002181924 | Frequency: 1
+4. Poems: Emily Bronte (Fount Classics) | ISBN: 0006279945 | Frequency: 1
+5. M. C. Higgins, the Great | ISBN: 0020434901 | Frequency: 1
+6. TALES OF THE SOUTH PACIFIC (Hudson River Editions) | ISBN: 0025845403 | Frequency: 1
+7. Iggie's House | ISBN: 0027110400 | Frequency: 1
+8. The One in the Middle Is the Green Kangaroo | ISBN: 0027110559 | Frequency: 1
+9. Tiger Eyes | ISBN: 002711080X | Frequency: 1
+10. The Pain and the Great One (Richard Jackson Books (Atheneum Hardcover)) | ISBN: 0027111008 | Frequency: 1
+
+Cluster 8
+--------------------------------------------------------------------------------
+1. Paddington's Birthday Party | ISBN: 000123207X | Frequency: 1
+2. Paddington in the Kitchen | ISBN: 0001232088 | Frequency: 1
+3. Unknown Title - ISBN: 0001931377 | ISBN: 0001931377 | Frequency: 1
+4. 'Tis the Season to Be Crabby (Festive Peanuts) | ISBN: 000225218X | Frequency: 1
+5. Unknown Title - ISBN: 0003293459 | ISBN: 0003293459 | Frequency: 1
+6. Unknown Title - ISBN: 0006174345 | ISBN: 0006174345 | Frequency: 1
+7. AUTOBIOGRAPHY OF BENJAMIN FRANKLIN | ISBN: 0020029101 | Frequency: 1
+8. Unknown Title - ISBN: 0020064901 | ISBN: 0020064901 | Frequency: 1
+9. Unknown Title - ISBN: 0020065201 | ISBN: 0020065201 | Frequency: 1
+10. Unknown Title - ISBN: 0020065501 | ISBN: 0020065501 | Frequency: 1
+
+Cluster 9
+--------------------------------------------------------------------------------
+1. Roseanne: My Life As a Woman | ISBN: 006015957X | Frequency: 2
+2. Young Wives | ISBN: 0060175532 | Frequency: 2
+3. The Thief of Always | ISBN: 0061091464 | Frequency: 2
+4. The Great and Secret Show | ISBN: 0061099015 | Frequency: 2
+5. Up Island: A Novel | ISBN: 006109921X | Frequency: 2
+6. Little House in the Big Woods | ISBN: 0064400018 | Frequency: 2
+7. James and the Giant Peach | ISBN: 0140328718 | Frequency: 2
+8. The Saggy Baggy Elephant | ISBN: 0307021106 | Frequency: 2
+9. Tawny Scrawny Lion | ISBN: 0307021688 | Frequency: 2
+10. Richard Scarry's Splish-Splash Sounds (Look Look Book) | ISBN: 0307119262 | Frequency: 2
+
